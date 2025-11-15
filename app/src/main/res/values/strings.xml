@@ -9,11 +9,19 @@
     <string name="or_sign_in_with">- Or sign in with -</string>
     <string name="google">Google</string>
     <string name="facebook">Facebook</string>
-    <string name="dont_have_account">Don't have an account? Sign up</string>
+    <string name="signup_text">
+        Don\'t have an account ?
+        <font color="#00BCD4">Sign Up</font>
+    </string>
     <string name="full_name">Full Name</string>
     <string name="phone">Phone</string>
     <string name="gender">Gender</string>
     <string name="confirm_password">Confirm password</string>
     <string name="sign_in_withgoogle">Sign in with Google</string>
     <string name="sign_in_withfacebook">Sign in with Facebook</string>
+    <string name="signin_text">
+        Already have an account ?
+        <font color="#00BCD4">Sign In</font>
+    </string>
+    <string name="back_button_desc">Navigate back to the previous screen</string>
 </resources>
