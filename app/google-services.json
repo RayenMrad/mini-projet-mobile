@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "780688292134",
+    "project_id": "petfinder-95218",
+    "storage_bucket": "petfinder-95218.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:780688292134:android:f518605629ccb69fd469e7",
+        "android_client_info": {
+          "package_name": "com.example.petfinder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCus0_ggVn0pvzmZhBIiY8Ev1HktbI4Ec0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
